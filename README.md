@@ -1,3 +1,5 @@
+
+
 ‼️ This repo is no longer maintained & has been deprecated in favor of https://github.com/Crypto-Phunks/nft-sales-twitter-bot
 
 <h1>Twitter NFT sales bot</h1>
@@ -14,7 +16,7 @@ In order to use this you’ll need to apply for Elevated access via the Twitter 
 $ npm install
 ```
 
-1. Create `.env` file & add contents from `example.env` -- Add your API credentials.
+1. Create `.env` file & add contents from `example.env` -- Add your API credentials (`ALCHEMY_API_KEY`, `TW_CONSUMER_KEY`, `TW_CONSUMER_SECRET`, `TW_ACCESS_TOKEN_KEY`, `TW_ACCESS_TOKEN_SECRET`).
 2. Edit the `src/config.ts` file to add your smart contract & customize the tweet parameters.
 3. Edit `src/app.service.ts` to customize for your use (Experienced users only & not a requirement).
 4. Build & Deploy `npm run build`
